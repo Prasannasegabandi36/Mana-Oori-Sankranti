@@ -1,0 +1,210 @@
+/* Each game uses the size of its own stage, including phone landscape mode. */
+.rv-sky {
+  position: absolute;
+  inset: 0;
+  container: rv-sky / size;
+  pointer-events: auto;
+  isolation: isolate;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px solid #f5b667ad;
+  overflow: hidden;
+  box-shadow: 0 8px 36px #10052777;
+  background: #21103d;
+}
+.rv-sky .flight {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+  outline-offset: -6px;
+}
+.rv-sky .flight-hud,
+.rv-sky .flight-help {
+  position: absolute;
+  color: var(--ivory);
+  pointer-events: none;
+  font-weight: 700;
+  font-size: clamp(.85rem, 2.1cqw, 1rem);
+}
+.rv-sky .flight-hud {
+  inset: 12px 14px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rv-sky .flight-hud > span {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 30px;
+  border: var(--edge);
+  background: #1b0d35e0;
+}
+.rv-sky .flight-hud b {
+  color: var(--gold);
+}
+.rv-sky .flight-help {
+  width: 100%;
+  bottom: 0;
+  padding: 14px 6px;
+  line-height: 1.4;
+  text-shadow: 0 2px 4px #100527;
+  background: linear-gradient(transparent,#1b0d35e6 36%);
+}
+.rv-sky .flight-help strong {
+  color: var(--gold);
+}
+.rv-sky .kitchen {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 44% 56%;
+  align-items: center;
+  background: radial-gradient(circle at 19% 55%, #ef873784, transparent 30%),
+    linear-gradient(135deg,#642453,#28153e 65%);
+}
+.rv-sky .hearth {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse closest-side,#ffd27f42,transparent);
+}
+.rv-sky .hearth > svg {
+  height: min(100%, 52cqw);
+  width: 100%;
+  overflow: visible;
+}
+.rv-sky .steam {
+  animation: rv-steam 2s ease-in-out alternate infinite;
+  transform-origin: center 122px;
+  transform-box: view-box;
+}
+.rv-sky .steam.two { animation-delay: -.7s; }
+.rv-sky .steam.three { animation-delay: -1.4s; }
+.rv-sky .flame {
+  animation: rv-heat .6s ease-in-out alternate infinite;
+  transform-origin: center 282px;
+}
+@keyframes rv-steam {
+  from { opacity: .25; transform: translateY(4px) scaleY(.94); }
+  to { opacity: .8; transform: translateY(-2px) scaleY(1.1); }
+}
+@keyframes rv-heat {
+  from { transform: scale(1,.93); }
+  to { transform: scale(1,1.11); }
+}
+.rv-sky .recipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  height: 100%;
+  padding: 0 6% 0 0;
+  gap: min(2.4cqh, 16px);
+}
+.rv-sky .recipe .step {
+  color: var(--gold);
+  font-size: clamp(.84rem,2.1cqw,1rem);
+  font-weight: 700;
+}
+.rv-sky .recipe h3 {
+  font: 700 clamp(1.8rem,min(7.3cqh,4.4cqw),3.2rem)/1.1 var(--serif);
+  color: var(--ivory);
+  margin: 0;
+}
+.rv-sky .trays {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: clamp(6px,1.2cqw,12px);
+}
+.rv-sky .trays button {
+  flex-direction: column;
+  height: min(23cqh,16.5cqw,145px);
+  gap: min(1.3cqh,6px);
+  border-radius: clamp(10px,2cqw,18px);
+  border: var(--edge);
+  color: #ffeaca;
+  background: linear-gradient(#ffffff10,#180a32a0);
+  font-size: clamp(.84rem,2.1cqw,1rem);
+  white-space: nowrap;
+}
+.rv-sky .trays button:disabled {
+  opacity: .75;
+  color: #92fdd6;
+  background: #13504166;
+  border-color: #7efbc9;
+}
+.rv-sky .trays svg { width: 86%; height: 62%; }
+.rv-sky .hint {
+  color: #ffe5d9;
+  font-size: clamp(.86rem,2.1cqw,1rem);
+  margin: 0;
+}
+.rv-sky .stir-meter {
+  width: 90%;
+  height: clamp(22px,6.5cqh,38px);
+  background: linear-gradient(90deg,#882b67,#f89637,#882b67);
+  border: 2px solid #ffd88c;
+  border-radius: 30px;
+  position: relative;
+  margin: min(3cqh,22px) 0;
+}
+.rv-sky .stir-meter span {
+  position: absolute;
+  inset: 0 auto 0 30%;
+  width: 40%;
+  background: repeating-linear-gradient(45deg,#139f83 0 6px,#16c2a0 6px 12px);
+  border-inline: 2px solid white;
+}
+.rv-sky .stir-meter b {
+  position: absolute;
+  top: -9px;
+  bottom: -9px;
+  width: 9px;
+  border-radius: 8px;
+  background: white;
+  border: 2px solid #301336;
+  box-shadow: 0 0 9px #160e45;
+  transform: translateX(-50%);
+}
+.rv-sky .stir-button {
+  background: linear-gradient(#ffdd82, #ff9f29);
+  color: #471633;
+  border-radius: 40px;
+  border: 2px solid #ffe9ab;
+  min-height: 44px;
+  font-size: 1.2rem;
+  width: min(85%,220px);
+  box-shadow: 0 4px 0 #913047;
+}
+@container rv-sky (aspect-ratio < 1/1) {
+  .rv-sky .kitchen {
+    grid-template-columns: 100%;
+    grid-template-rows: 39% 61%;
+    background: radial-gradient(ellipse at 50% 23%, #ef873784, transparent 32%),
+      linear-gradient(#642453,#28153e 60%);
+  }
+  .rv-sky .hearth > svg { height: 100%; }
+  .rv-sky .recipe { padding: 0 4% 1%; gap: 1.6cqh; }
+  .rv-sky .recipe h3 { font-size: clamp(1.45rem,5.5cqh,2.8rem); }
+  .rv-sky .trays button { height: 15cqh; }
+  .rv-sky .trays svg { height: 54%; }
+  .rv-sky .flight-help { padding: 18px 12px 10px; }
+}
+@container rv-sky (height < 345px) {
+  .rv-sky .flight-hud { inset: 5px 7px auto; }
+  .rv-sky .flight-hud > span { padding: 3px 10px; }
+  .rv-sky .flight-help { padding: 6px; }
+  .rv-sky .recipe { gap: 1.8cqh; }
+  .rv-sky .recipe h3 { font-size: 1.4rem; }
+  .rv-sky .trays button { font-size: .8rem; height: 24cqh; gap: 1px; }
+  .rv-sky .trays svg { height: 52%; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .rv-sky .steam, .rv-sky .flame { animation: none; }
+}

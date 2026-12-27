@@ -1,0 +1,190 @@
+/* Scale the field, notes and controls as one unit inside the mission panel. */
+.fg-frame {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  pointer-events: auto;
+  text-align: center;
+  color: var(--ivory);
+}
+.fg-stage {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: min(2cqh, 14px);
+}
+.fg-map, .fg-paddy {
+  position: relative;
+  flex: none;
+  width: min(96cqw, calc((100cqh - 143px) * 1.25), 665px);
+  aspect-ratio: 5 / 4;
+  isolation: isolate;
+  border: 3px solid var(--gold);
+  outline: 3px solid #893e34;
+  border-radius: 6% / 7.5%;
+  background-color: #75993d;
+  overflow: hidden;
+  box-shadow: 0 12px 36px #0d052990;
+}
+.fg-map, .fg-crops {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+.fg-frame svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fg-map .fg-tile {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: radial-gradient(ellipse at center, #659541, #4c793c);
+}
+.fg-map button.fg-tile {
+  background: radial-gradient(#83ba46 32%, #709d33);
+  box-shadow: inset 0 0 0 1.5px #4a7836, inset 0 0 0 4px #b6d84d;
+  border-radius: 13%;
+  touch-action: manipulation;
+}
+.fg-map button.fg-tile:focus-visible, .fg-crops button:focus-visible {
+  outline: 3px solid #fff4a3;
+  outline-offset: -4px;
+}
+.fg-map button.fg-tile:hover:enabled {
+  transform: none;
+}
+.fg-tile svg {
+  transition: transform .21s ease;
+}
+.fg-linked .fg-track {
+  stroke: #f02e62;
+  stroke-width: 11px;
+}
+.fg-cow {
+  position: absolute;
+  width: 20%;
+  height: 25%;
+  transition: top .15s linear, left .15s linear;
+  pointer-events: none;
+}
+.fg-note {
+  width: min(100%, 580px);
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  font: 400 .96rem/1.3 var(--body);
+  text-shadow: 0 1px 4px #0c0722;
+}
+.fg-note p {margin: 0;}
+.fg-count {
+  color: var(--gold);
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+.fg-controls {display: flex; gap: 10px;}
+.fg-controls button, .fg-rain button {
+  border-radius: 99px;
+  padding: 10px 20px;
+  min-height: 40px;
+  border: var(--edge);
+  background: #30133e;
+}
+.fg-controls .fg-help, .fg-rain button {
+  color: #511833;
+  background: linear-gradient(#ffe896, #ffae3a);
+}
+.fg-paddy {background: #84a448;}
+.fg-hills {
+  height: 27%;
+  width: 100%;
+  overflow: hidden;
+  background: #b3b53d;
+}
+.fg-hills svg {width: 101%;height: auto;}
+.fg-crops {
+  position: absolute;
+  inset: 23% 0 0;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  background: repeating-linear-gradient(to bottom, #83a848, #55965a 23%, #4d8881 29%, #adbd4a 30%, #728e33 33.33%);
+  touch-action: none;
+}
+.fg-crops button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  color: #aad847;
+}
+.fg-crops [data-kind="gold"] {
+  color: #ffd93a;
+  filter: drop-shadow(0 1px 4px #f9c84c);
+}
+.fg-ribbon {fill: #698832;}
+[data-kind="gold"] .fg-ribbon {fill: #fa3d53;}
+.fg-glint {display: none;}
+[data-kind="gold"] .fg-glint {
+  display: block;
+  animation: fg-shimmer .7s ease-in-out infinite alternate;
+}
+@keyframes fg-shimmer {from {opacity: .42;} to {opacity: 1;}}
+.fg-crops [data-kind="cut"] {cursor: default;}
+.fg-rain {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 20px;
+  background: #130c39d9;
+  font: bold clamp(1.2rem, 5cqw, 2.3rem)/1 var(--serif);
+}
+.fg-clock {
+  width: min(90%,330px);
+  height: 8px;
+  background: #749abe55;
+  overflow: hidden;
+  border-radius: 999px;
+}
+.fg-clock span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #ff806c, #ffe782);
+}
+.fg-tip {
+  color: #ffdfa3;
+  font-size: .9rem;
+}
+@container (min-aspect-ratio: 8 / 5) {
+  .fg-stage {flex-direction: row;gap: 3cqw;}
+  .fg-map, .fg-paddy {
+    width: min(61cqw, 120cqh, 665px);
+  }
+  .fg-note {width: 32cqw; gap: 12px;}
+  .fg-controls button {padding: 9px 14px;}
+}
+@container (max-width: 550px) {
+  .fg-note {font-size: .9rem;}
+  .fg-count {font-size: .95rem;}
+  .fg-controls button {padding: 8px 12px;font-size: .88rem;}
+}
+.fg-hills {transition: filter .35s ease;}
+.fg-rain::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0;
+  background: repeating-linear-gradient(110deg, #d8f5ff55 0 1px, transparent 1px 20px);
+  mask-image: repeating-linear-gradient(0deg, black 0 3px, transparent 18px 42px);
+  animation: fg-drizzle .5s linear infinite;
+}
+@keyframes fg-drizzle {
+  to {mask-position: 0 42px;}
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 160">
+<title>Tara in turquoise and pink festival dress</title>
+<defs>
+<linearGradient id="skirt"><stop stop-color="#a10e62"/><stop offset=".46" stop-color="#ff3884"/><stop offset=".87" stop-color="#dd144f"/><stop offset="1" stop-color="#a70d48"/></linearGradient>
+<radialGradient id="skin" cx=".4" cy=".32" r=".73"><stop stop-color="#ffd498"/><stop offset="1" stop-color="#c87046"/></radialGradient>
+</defs>
+<g stroke="#481933" stroke-width="3" stroke-linejoin="round">
+<path fill="#442136" d="M78 52Q105 60 92 91Q105 98 94 109Q99 123 84 130L80 116Q69 116 79 95Z"/>
+<path fill="#ffbe30" d="M82 112l16 0 2 6-19 1Z"/>
+<path fill="#411733" d="M38 132H48V151H28Q28 143 38 142ZM62 132H72L75 142Q84 145 83 151H60Z"/>
+<path fill="#d58154" d="M38 86Q26 116 16 117Q4 120 9 108L26 83ZM75 84Q83 100 91 102Q103 104 98 113Q88 126 69 98Z"/>
+<path fill="#0abbb3" d="M44 71Q23 68 17 91L30 98L36 88L35 105H74L73 88L80 98L93 88Q85 67 64 71Z"/>
+<path fill="url(#skirt)" d="M36 100L73 100Q88 119 94 138Q55 152 15 138Q24 118 36 100Z"/>
+<path d="M43 110L36 137M67 110L73 136M55 110V141" fill="none" stroke="#b01953"/>
+<path d="M22 132Q56 144 88 132M34 103H75M34 76L71 104" fill="none" stroke="#ffcf46" stroke-width="6"/>
+<path fill="#22112b" d="M14 49C0 0 57 -5 75 9Q103 20 94 50L82 69H24Z"/>
+<path fill="url(#skin)" d="M53 23Q44 35 20 39Q5 33 8 49Q9 58 21 57C25 87 85 87 89 57Q103 55 100 44Q99 35 88 39Q67 38 53 23Z"/>
+</g>
+<g fill="#fff6d4" stroke="#e89109" stroke-width="2">
+<circle cx="90" cy="23" r="7"/><circle cx="95" cy="32" r="6"/><circle cx="83" cy="16" r="6"/>
+<path d="M15 51L8 66H22ZM94 51L87 66H101Z"/>
+</g>
+<path d="M30 43Q35 39 42 41M67 41Q74 39 79 43M49 65Q54 69 60 65" stroke="#502035" fill="none" stroke-width="2.8" stroke-linecap="round"/>
+<g fill="#2f162a"><ellipse cx="37" cy="52" rx="5" ry="7"/><ellipse cx="72" cy="52" rx="5" ry="7"/></g>
+<g fill="#fff"><circle cx="39" cy="49" r="2"/><circle cx="74" cy="49" r="2"/></g>
+<circle cx="55" cy="39" r="3.4" fill="#d90c3e"/>
+<path d="M54 5V22" stroke="#ffc645" stroke-width="3"/><circle cx="54" cy="22" r="5" fill="#ffe760"/>
+<g fill="#ef645a" opacity=".55"><ellipse cx="30" cy="60" rx="6" ry="3"/><ellipse cx="79" cy="60" rx="6" ry="3"/></g>
+</svg>

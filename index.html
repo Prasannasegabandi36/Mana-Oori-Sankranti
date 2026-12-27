@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160d34">
+  <meta name="description" content="Three days of Sankranti in a Telugu village, one line of rice flour, and an old friend left outside it. Help Tara bring everyone together in one continuous rangoli pattern.">
+  <title>Mana Oori Sankranti · The Ninth Dot</title>
+  <meta property="og:title" content="Mana Oori Sankranti · The Ninth Dot">
+  <meta property="og:description" content="Play as Tara in a Telugu village. Celebrate Bhogi, Sankranti and Kanuma and find out whose place her grandmother has saved in the family rangoli.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" as="image" href="assets/sisters.webp" media="(aspect-ratio > 4/5)">
+  <link rel="preload" as="image" href="assets/sisters-portrait.webp" media="(max-aspect-ratio:4/5)">
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="src/adventure.css">
+  <link rel="stylesheet" href="src/sky.css">
+  <link rel="stylesheet" href="src/fields.css">
+  <link rel="stylesheet" href="src/feast.css">
+  <link rel="stylesheet" href="src/family.css">
+  <link rel="stylesheet" href="src/story/story.css">
+  <link rel="stylesheet" href="src/story/bhogi.css">
+  <link rel="stylesheet" href="src/story/sweets.css">
+  <link rel="stylesheet" href="src/story/tour.css">
+  <script defer src="src/puzzles.js"></script>
+  <script defer src="src/story/sound.js"></script>
+  <script defer src="src/story/puppet.js"></script>
+  <script defer src="src/story/scenery.js"></script>
+  <script defer src="src/story/melika.js"></script>
+  <script defer src="src/petals.js"></script>
+  <script defer src="src/studio.js"></script>
+  <script defer src="src/designs.js"></script>
+  <script defer src="src/sky.js"></script>
+  <script defer src="src/fields.js"></script>
+  <script defer src="src/title-art.js"></script>
+  <script defer src="src/game.js"></script>
+  <script defer src="src/art.js"></script>
+  <script defer src="src/family.js"></script>
+  <script defer src="src/feast.js"></script>
+  <script defer src="src/postcard.js"></script>
+  <script defer src="src/story/world.js"></script>
+  <script defer src="src/story/muggu.js"></script>
+  <script defer src="src/story/courtyard.js"></script>
+  <script defer src="src/story/challenges.js"></script>
+  <script defer src="src/story/celebration.js"></script>
+  <script defer src="src/story/bhogi.js"></script>
+  <script defer src="src/story/sweets.js"></script>
+  <script defer src="src/adventure.js"></script>
+  <script defer src="src/story/script.js"></script>
+  <script defer src="src/story/tour.js"></script>
+  <script defer src="src/story/story.js"></script>
+</head>
+<body>
+  <div class="scene" aria-hidden="true"></div>
+  <div id="fireflies" aria-hidden="true"></div>
+  <audio id="music" src="assets/dusk.mp3" preload="none" loop></audio>
+  <header>
+    <button class="round" id="home" data-icon="home" aria-label="Home" hidden></button>
+    <button class="round" id="help" data-icon="help" aria-label="How to play" hidden></button>
+    <span class="spacer"></span>
+    <button class="round" id="sound" data-icon="mute" aria-label="Turn sound on"></button>
+    <button class="round" id="full" data-icon="full" aria-label="Full screen"></button>
+  </header>
+  <main>
+    <section id="titlePage" aria-label="Main menu">
+      <button id="original" hidden>My rangoli</button>
+      <div class="logo">
+        <svg class="crest" viewBox="0 0 220 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <g id="half">
+            <path d="M110 38Q94 24 110 3Q126 24 110 38ZM110 38Q88 34 88 13Q105 17 110 38ZM110 38Q85 44 75 25Q91 23 110 38Z"/>
+            <path d="M101 41Q92 48 78 39T66 35Q67 39 70 36M59 35H20M13 35l-3-3-3 3 3 3Z"/>
+            <circle cx="98" cy="10" r="1.5" fill="currentColor"/>
+          </g>
+          <use href="#half" transform="translate(220 0)scale(-1 1)"/>
+          <path fill="currentColor" d="M110 32Q104 24 110 15Q116 24 110 32Z"/>
+        </svg>
+        <h1>Mana Oori Sankranti</h1>
+        <div class="eyebrow">The Ninth Dot</div>
+        <p class="hook">Who’s missing from the family rangoli?</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Tara and Meera kneel together, adding coloured powder to a lotus and peacock-feather rangoli on the courtyard floor.">
+        <div class="floor-muggu" hidden><img alt="" draggable="false"></div>
+      </div>
+      <nav class="menu" id="modeMenu" inert>
+        <span id="preparing" role="status">Preparing the village…</span>
+        <button id="story" class="primary"><span>Begin the Story</span></button>
+        <div class="startModes">
+          <button id="start"><span>Explore Village</span></button>
+          <button id="tour"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2 15q10 5 20 0c-2 10-18 10-20 0ZM12 3c0 4-7 8 0 11 7-3 1-8 0-11ZM4 11l-2-2M20 11l2-2M6 6 5 4M18 6l1-2"/>
+          </svg><span>Festival Tour</span></button>
+          <button id="together"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="8" cy="8" r="3.5"/><path d="M1 20v-2c0-6 14-6 14 0v2M15 5a3.5 3.5 0 0 1 0 7M17 14q6 0 6 6"/>
+          </svg><span>Play Together</span></button>
+        </div>
+        <div class="links">
+          <button id="memories" data-icon="book">Notebook</button>
+          <i></i>
+          <button id="oneLine" data-icon="flower">Quick Play</button>
+          <i></i>
+          <button id="openBook" data-icon="pattern">Pattern Book</button>
+          <i></i>
+          <button id="colour" data-icon="star">Rangoli Art</button>
+          <i></i>
+          <button id="draw" data-icon="pen">Free Draw</button>
+        </div>
+      </nav>
+    </section>
+    <section id="adventure" hidden aria-label="Sankranti village">
+      <div id="missionHeader">
+        <div class="eyebrow" id="missionLabel"></div>
+        <h2 id="missionTitle"></h2>
+      </div>
+      <div id="stage"></div>
+      <div id="villageFoot" hidden></div>
+    </section>
+    <section id="playPage" hidden aria-label="Puzzle">
+      <div class="hud">
+        <div class="eyebrow" id="chapter"></div>
+        <h2 id="name"></h2>
+        <div class="stats"><span id="lit"></span><i></i><span id="moves"></span><i></i><span id="par"></span></div>
+      </div>
+      <div id="board" class="board"></div>
+      <div class="play-foot">
+        <p id="rule"></p>
+        <div id="feedback" role="status"></div>
+        <div class="tools">
+          <button id="undo" data-icon="undo">Undo</button>
+          <button id="restart" data-icon="reset">Restart</button>
+          <button id="hint" data-icon="bulb">Hint</button>
+        </div>
+      </div>
+    </section>
+    <section id="studioPage" hidden aria-label="Free draw">
+      <div class="hud">
+        <div class="eyebrow">Free Draw</div>
+        <h2>Muggu Studio</h2>
+        <p>Draw a muggu. Place it in the courtyard.</p>
+      </div>
+      <canvas width="1440" height="1440" class="board" id="sheet" aria-label="Symmetry drawing surface"></canvas>
+      <div class="play-foot">
+        <div id="palette"></div>
+        <div class="tools">
+          <button id="back" data-icon="undo">Undo</button>
+          <button id="fold" data-icon="flower">8×</button>
+          <button id="clear" data-icon="reset">Clear</button>
+          <button id="place" data-icon="home" title="Place in the courtyard">Place</button>
+          <button id="save" data-icon="save">Save</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <button class="round" data-icon="close" id="close" aria-label="Close"></button>
+    <div id="contents"></div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <noscript>Enable JavaScript to play Mana Oori Sankranti.</noscript>
+</body>
+</html>

@@ -1,0 +1,204 @@
+/* Courtyard supper. Each .ft-setting owns a local coordinate system. */
+.rv-feast {
+  position:absolute;
+  inset:0;
+  pointer-events:auto;
+  border:1px solid #ffcf7f9c;
+  border-radius:clamp(16px,3cqw,30px);
+  overflow:hidden;
+  display:grid;
+  grid-template-rows:10% 55% 35%;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 25%,#ad465d66,transparent 62%),
+    linear-gradient(160deg,#531e47,#221135 70%);
+  box-shadow:0 10px 40px #13052180;
+}
+.rv-feast .ft-progress {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 4%;
+  color:var(--gold);
+  font-size:clamp(.8rem,2.5cqh,1.16rem);
+  font-weight:700;
+}
+.rv-feast .ft-progress:before {
+  order:1;
+  content:'';
+  height:12px;
+  width:36%;
+  background:radial-gradient(circle,#ffd650 0 3px,transparent 4px) center/22px 12px repeat-x;
+}
+.rv-feast .ft-progress span:last-child {order:2}
+.rv-feast .ft-guests {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  grid-auto-rows:minmax(0,1fr);
+}
+.rv-feast .ft-seat {
+  min-width:0;
+  position:relative;
+  container-type:size;
+  background:
+    repeating-linear-gradient(#e9923400 0 6px,#872f1b2b 6px 8px) bottom / 100% 33% no-repeat,
+    linear-gradient(transparent 65%, #feba62 65% 66%, #9b462f 66% 88%, #ed9f44 88% 89%,#763021 89% 99%, #ffc571 99%);
+}
+.rv-feast .ft-setting {position:absolute;inset:0}
+.rv-feast .ft-setting:before {
+  content:'';
+  position:absolute;
+  inset:0 0 35%;
+  border-radius:48% 48% 0 0;
+  background:radial-gradient(ellipse at 50% 80%,#ffda6999,transparent 73%);
+  opacity:0;
+}
+.rv-feast .ft-active .ft-setting:before {opacity:1}
+.rv-feast .ft-guest {
+  position:absolute;
+  height:min(63cqh,112cqw);
+  width:auto;
+  bottom:11%;
+  left:50%;
+  translate:-50% 0;
+  clip-path:inset(0 0 31%);
+  filter:drop-shadow(0 2px 3px #290b1b70);
+}
+.rv-feast .ft-active .ft-guest {animation:ftWave 1.55s ease-in-out alternate infinite}
+.rv-feast .ft-wish {
+  position:absolute;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  bottom:76%;
+  left:50%;
+  translate:-50% 0;
+  width:min(72cqw,27cqh);
+  aspect-ratio:1.26;
+  background:#fff4d2;
+  border:2px solid #ffbf48;
+  border-radius:35%;
+  box-shadow:0 3px 8px #22093080;
+  font-size:min(29cqw,15cqh);
+  color:#5a1638;
+  font-weight:700;
+}
+.rv-feast .ft-wish:before {
+  position:absolute;
+  content:'';
+  background:#fff4d2;
+  width:20%;
+  height:18%;
+  bottom:-16%;
+  left:35%;
+  clip-path:polygon(0 0,100% 0,40% 100%);
+}
+.rv-feast .ft-wish svg {height:90%;width:90%}
+.rv-feast .ft-served .ft-wish {background:transparent;box-shadow:none;border:none}
+.rv-feast .ft-served .ft-wish:before {display:none}
+.rv-feast .ft-served .ft-wish svg {width:54%;height:64%;animation:ftHeart .52s ease-out}
+.rv-feast .ft-mat {
+  position:absolute;
+  width:min(98cqw,67cqh);
+  height:26%;
+  bottom:10%;
+  left:50%;
+  translate:-50% 0;
+}
+.rv-feast .ft-mat>svg {width:100%;height:100%}
+.rv-feast .ft-active .ft-mat {filter:drop-shadow(0 0 6px #fff496)}
+.rv-feast .ft-dish {
+  position:absolute;
+  inset:-24% 17% 26%;
+  display:none;
+}
+.rv-feast .ft-dish svg {width:100%;height:100%}
+.rv-feast .ft-served .ft-dish {display:block;animation:ftServe .34s ease-out}
+.rv-feast .ft-setting strong {
+  position:absolute;
+  bottom:1%;
+  left:50%;
+  translate:-50% 0;
+  background:#501f2d;
+  border-radius:16px;
+  color:#ffe6b5;
+  font-size:clamp(.72rem,11.3cqw,1.15rem);
+  padding:0 min(5cqw,14px);
+  line-height:1.5;
+}
+.rv-feast .ft-active strong {background:#ffe675;color:#521825}
+.rv-feast .ft-controls {
+  min-height:0;
+  display:flex;
+  align-items:center;
+  flex-direction:column;
+  justify-content:center;
+  gap:min(1.5cqh,12px);
+  padding:0 2%;
+}
+.rv-feast .ft-caption {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  gap:2cqw;
+  color:#fff4c7;
+  font-size:clamp(.84rem,3.2cqh,1.38rem);
+  font-weight:bold;
+}
+.rv-feast .ft-caption p {line-height:1.15}
+.rv-feast .ft-show {
+  background:#4b284a;
+  border:var(--edge);
+  border-radius:30px;
+  flex:none;
+  font-size:clamp(.77rem,2.5cqh,1rem);
+  padding:clamp(5px,1.24cqh,12px) 13px;
+}
+.rv-feast .ft-ready {
+  background:linear-gradient(#fff1a2,#ffae35);
+  border:2px solid #ffda87;
+  color:#471930;
+  box-shadow:0 3px #bc5123;
+  border-radius:50px;
+  font-size:clamp(.94rem,3cqh,1.26rem);
+  min-height:clamp(40px,10cqh,62px);
+  padding:0 28px;
+}
+.rv-feast .ft-tray {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  width:min(100%,720px);
+  height:min(20cqh,150px);
+  gap:clamp(4px,1.3cqw,18px);
+}
+.rv-feast .ft-tray button {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  min-width:0;
+  min-height:0;
+  padding:3% 0;
+  gap:4%;
+  background:linear-gradient(#622c57,#36193e);
+  border:1px solid #e9a558ad;
+  border-radius:clamp(12px,2cqw,20px);
+  font-size:clamp(.73rem,min(3.8cqw,2.6cqh),1.12rem);
+}
+.rv-feast .ft-tray svg {width:95%;height:68%;min-height:0}
+@keyframes ftWave {to{rotate:4deg;transform:translateY(-2%)}}
+@keyframes ftHeart {0%{scale:.1}70%{scale:1.32}100%{scale:1}}
+@keyframes ftServe {from{translate:0 24%;opacity:0}to{translate:0;opacity:1}}
+@container (max-aspect-ratio: 1.25) {
+  .rv-feast {grid-template-rows:7% 62% 31%}
+  .rv-feast .ft-guests {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .rv-feast .ft-tray {height:min(18cqh,120px)}
+  .rv-feast .ft-caption {font-size:clamp(.86rem,4cqw,1.1rem)}
+}
+@container (max-height:320px) {
+  .rv-feast {grid-template-rows:10% 52% 38%}
+  .rv-feast .ft-controls {gap:4px}
+  .rv-feast .ft-tray {height:21cqh}
+  .rv-feast .ft-tray button {flex-direction:row;gap:4px;padding:0}
+  .rv-feast .ft-tray svg {width:38%;height:80%}
+}

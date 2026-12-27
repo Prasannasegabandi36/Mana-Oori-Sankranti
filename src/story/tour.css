@@ -1,0 +1,147 @@
+/* Keep the whole second row clear of the floor, including on small phones. */
+#tour {background:linear-gradient(#7d304e,#461735);color:#ffebae}
+#tour .ico {color:#ffd16d}
+@media(max-width:750px) {
+  #titlePage .startModes {gap:7px;width:min(96vw,604px)}
+  #titlePage .startModes button {gap:6px;padding:0 8px;font-size:clamp(1rem,3.2vw,1.2rem)}
+}
+@media(max-width:520px) {
+  #titlePage .startModes .ico {display:none}
+  #titlePage .startModes button {font-size:3.85vw;padding:0 2.2vw}
+}
+@media(max-width:365px) {
+  #titlePage .startModes {gap:5px}
+  #titlePage .startModes :is(#start,#tour,#together) {
+    padding:0 5px!important;white-space:normal;font-size:1rem!important;flex:1
+  }
+  #titlePage .startModes span {width:8ch}
+}
+dialog.festivalTour {
+  max-width:min(94vw,730px);padding:30px 34px 22px;
+  background:radial-gradient(ellipse at 50% 0,#5b254d,transparent 63%),linear-gradient(155deg,#361843,#1f113a 90%);
+}
+.festivalTour #contents h2 {margin:6px 28px 8px}
+.festivalTour #contents .tourGuide {margin:0 auto 19px;max-width:31em;line-height:1.4;text-wrap:balance}
+.tourBody {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:22px}
+.tourDays {display:grid;gap:11px}
+.tourDays button {
+  display:flex;text-align:left;gap:12px;min-height:81px;border-radius:22px;
+  padding:8px 23px 8px 12px;border:1px solid #ffcb765e;
+  background:linear-gradient(110deg,#74314e63,#66427342);box-shadow:0 4px 9px #11011840;
+}
+.tourDays button.upNext {
+  border-color:#ffc761;box-shadow:inset 0 0 0 3px #ffbd6c20,0 0 16px #ff8a1d2b;
+  background:linear-gradient(110deg,#983d46ba,#8a355262)
+}
+.tourFace {
+  border:1px solid #ffcc86;display:block;flex:none;overflow:hidden;
+  width:58px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 65%,#ffbd67,#aa3752)
+}
+.tourDays button:nth-child(2) .tourFace {background:radial-gradient(circle at 50% 65%,#caffb9,#078985)}
+.tourDays button:nth-child(3) .tourFace {background:radial-gradient(circle at 50% 65%,#ffb7df,#7750a0)}
+.tourFace img {width:115%;display:block;margin:1% 0 0 -7%}
+.tourName {flex:1;display:grid;gap:4px}
+.tourName small {font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+.tourName b {font:700 1.52rem/1 var(--serif)}
+.tourBest {font-size:.9rem;color:#ffe1a5}
+.tourArt {display:grid;justify-items:center;gap:7px}
+.tourArt strong {font-size:1.04rem;font-variant-numeric:tabular-nums}
+.tourRangoli {width:100%;background:radial-gradient(closest-side,#ae375453,#81275219 88%,transparent)}
+.tourRangoli svg {width:100%;height:auto;display:block;filter:drop-shadow(0 3px 4px #12032c88)}
+.festivalTour #contents .tourFoot {font-size:.85rem;color:#e6c6ce;margin:18px 0 0}
+.tourDyes {display:flex;gap:7px;justify-content:center;margin-top:15px}
+.tourDyes button {
+  font-size:.89rem;border-radius:30px;padding:6px 12px;min-height:42px;
+  border:1px solid transparent;color:#ffeadb;gap:7px
+}
+.tourDyes button:before {content:'';display:block;background:var(--dye);border:1px solid var(--ivory);width:20px;height:20px;border-radius:50%}
+.tourDyes button[aria-pressed=true] {background:#9e465657;border-color:var(--gold);color:var(--gold)}
+.result .tourRangoli {width:min(29vh,234px);margin:0 auto 18px}
+.result #contents:has(#tourNext) h2 {font-size:clamp(1.95rem,4.5vh,2.64rem)}
+.result #tourNext {min-width:0;max-width:100%;padding:0 20px}
+@media(prefers-reduced-motion:no-preference) {
+  .tourRangoli svg {animation:openFlower .55s ease-out both}
+  @keyframes openFlower {from {opacity:.24;transform:rotate(-12deg) scale(.78)}}
+}
+@media(max-width:680px) {
+  dialog.festivalTour {padding:22px 19px 19px;max-width:min(94vw,470px)}
+  .festivalTour #contents .eyebrow {display:none}
+  .festivalTour #contents h2 {font-size:clamp(1.9rem,6vw,2.6rem);margin:4px 28px 8px}
+  .festivalTour #contents .tourGuide {font-size:1rem;margin-bottom:10px}
+  .tourBody {display:flex;flex-direction:column;gap:12px}
+  .tourDays {width:100%;gap:8px}
+  .tourArt {gap:1px;width:100%}
+  .tourArt strong {font-size:.89rem}
+  .tourRangoli {width:min(21dvh,180px)}
+  .tourDays button {gap:9px;min-height:64px;border-radius:17px;padding:7px 12px 7px 8px}
+  .tourFace {width:46px}
+  .tourName b {font-size:1.28rem}
+  .tourName small {font-size:.75rem}
+  .tourBest .stars {font-size:.86rem;gap:2px}
+  .tourDyes {margin-top:10px;gap:3px}
+  .tourDyes button {font-size:.8rem;padding:3px 6px;gap:5px}
+  .tourDyes button:before {width:17px;height:17px}
+  .festivalTour #contents .tourFoot {font-size:.77rem;margin:12px auto 0}
+  .festivalTour #close {width:34px;height:34px;top:14px;right:14px}
+}
+@media(max-width:400px) {
+  .result #tourNext:before,.result #tourNext:after {display:none}
+  .result #contents:has(#tourNext) .secondary {gap:14px}
+  .result #contents:has(#tourNext) .secondary button {font-size:.92rem}
+}
+@media(max-width:359px),(max-height:690px) and (max-width:500px) {
+  dialog.festivalTour {padding:12px}
+  .festivalTour #contents h2 {font-size:1.8rem;margin:4px 28px}
+  .festivalTour #contents .tourGuide {font-size:.82rem;margin-bottom:6px}
+  .tourBody {gap:5px}
+  .tourRangoli {width:min(15dvh,118px)}
+  .tourFace {width:38px}
+  .tourDays button {min-height:49px;padding:4px 8px;gap:6px}
+  .tourName b {font-size:1.14rem}
+  .tourDays {gap:5px}
+  .tourDyes button {font-size:.77rem}
+  .tourDyes {margin-top:5px}
+  .festivalTour #contents #tourPhoto {margin-top:5px;height:46px}
+  .festivalTour #contents .tourFoot {margin-top:10px}
+  .festivalTour #close {top:10px;right:10px}
+}
+@media(max-height:540px) and (min-width:501px) {
+  dialog.festivalTour {max-width:min(96vw,700px);padding:12px 17px}
+  .festivalTour #contents .eyebrow,.festivalTour #contents .tourFoot {display:none}
+  .festivalTour #contents h2 {font-size:1.72rem;margin:0 28px 4px}
+  .festivalTour #contents .tourGuide {font-size:.85rem;margin-bottom:7px;max-width:95%}
+  .tourBody {display:grid;gap:8px}
+  .tourDays {gap:6px}
+  .tourDays button {min-height:50px;padding:4px 9px;gap:8px}
+  .tourName b {font-size:1.13rem}
+  .tourName small {font-size:.75rem}
+  .tourRangoli {width:min(41dvh,172px)}
+  .tourArt {gap:0}
+  .tourFace {width:40px}
+  .tourDyes {margin:6px 8px 0 0;display:inline-flex;gap:2px}
+  .tourDyes button {min-height:35px;font-size:.8rem;padding:0 6px}
+  .festivalTour #contents #tourPhoto {margin:6px auto 0;font-size:1.16rem;height:40px;padding:0 14px;min-width:0}
+  .festivalTour #tourPhoto:before,.festivalTour #tourPhoto:after {display:none}
+}
+.result #contents .tourTip {font-size:.93rem;color:var(--gold);text-wrap:balance;line-height:1.35}
+@media(max-height:690px) {
+  .result:has(#tourNext) {padding:18px 15px}
+  .result #contents:has(#tourNext) :is(.stars,h2,p,.tourRangoli) {margin-block:6px}
+  .result #contents:has(#tourNext) .secondary {margin-top:10px}
+  .result #contents #tourNext {margin-top:6px;height:48px}
+  .result #contents:has(#tourNext) .tourRangoli {width:min(23vh,145px)}
+}
+@media(max-height:540px) and (min-width:501px) {
+  .result:has(#tourNext) {max-width:min(96vw,715px);padding:13px}
+  .result #contents:has(#tourNext) {
+    display:grid;grid-template-columns:32% 1fr;column-gap:6px;align-items:center;justify-items:center;
+  }
+  .result #contents:has(#tourNext)>* {grid-column:2}
+  .result #contents:has(#tourNext) .tourRangoli {grid-area:1/1/9/2;width:min(100%,50dvh)}
+  .result #contents:has(#tourNext) h2 {font-size:1.6rem}
+  .result #contents:has(#tourNext) .stars {font-size:1.35rem}
+  .result #contents:has(#tourNext) :is(h2,.stars,p,.secondary) {margin-block:3px}
+  .result #contents:has(#tourNext) :is(p,.secondary button) {font-size:.86rem}
+  .result #contents #tourNext {height:44px;font-size:1.2rem}
+  .result #tourNext:before,.result #tourNext:after {display:none}
+}

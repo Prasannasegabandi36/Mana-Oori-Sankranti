@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 160">
+  <title>Balu in a blue festival kurta and gold-edged dhoti</title>
+  <defs>
+    <radialGradient id="skin" cx=".44" cy=".3" r=".76">
+      <stop stop-color="#ffcd91"/><stop offset=".56" stop-color="#e7a163"/><stop offset="1" stop-color="#ae5536"/>
+    </radialGradient>
+    <linearGradient id="kurta">
+      <stop stop-color="#0762ae"/><stop offset=".44" stop-color="#1ec7da"/>
+      <stop offset=".64" stop-color="#06aecf"/><stop offset="1" stop-color="#074bb1"/>
+    </linearGradient>
+    <linearGradient id="dhoti">
+      <stop stop-color="#edc784"/><stop offset=".35" stop-color="#fff4cb"/>
+      <stop offset=".68" stop-color="#fffdea"/><stop offset="1" stop-color="#edc784"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Gathered dhoti, a pair of slippers and a half-wave. -->
+    <g stroke="#481933" stroke-width="2.8">
+      <path fill="#692638" d="M33 138V144Q22 148 25 154H48L47 138ZM77 138V144Q88 148 85 154H62L63 138Z"/>
+      <path fill="url(#dhoti)" d="M32 108Q17 127 31 142L47 144L55 133L63 144L79 142Q93 127 78 108Z"/>
+      <path fill="url(#skin)" d="M24 93Q13 103 8 90Q1 84 5 76Q8 71 13 76L16 79Q19 75 21 80L28 85ZM90 92L100 108C105 119 93 123 88 113L78 99Z"/>
+    </g>
+    <path d="M33 120L47 138M52 130L42 120M76 120L65 138M60 131L69 120" fill="none" stroke="#dfb777" stroke-width="2.4"/>
+    <path d="M29 137L47 140M81 137L63 140" stroke="#e99817" stroke-width="3"/>
+    <path d="M39 72Q29 70 20 82L13 92L23 103L33 96L25 120Q55 126 85 120L78 96L83 109L99 101Q90 75 71 72Z"
+          fill="url(#kurta)" stroke="#481933" stroke-width="2.8"/>
+    <!-- Embroidered collar, brass buttons and hem. -->
+    <path d="M43 77L55 85L67 77M55 85V107M19 88L28 98M84 103L95 98M30 115Q55 120 80 115"
+          fill="none" stroke="#ffdb68" stroke-width="3"/>
+    <g fill="#ffed95" stroke="#bb7113" stroke-width="1.5">
+      <circle cx="55" cy="88" r="2.7"/><circle cx="55" cy="96" r="2.7"/><circle cx="55" cy="104" r="2.7"/>
+    </g>
+    <path fill="#a9f5ec" d="M37 105L41 99L45 105L41 110ZM65 105L69 99L73 105L69 110Z"/>
+    <!-- Tousled curls and round cheeks. -->
+    <path fill="#21172b" stroke="#481933" stroke-width="2.8"
+          d="M18 49C7 47 5 34 12 29Q6 14 24 16Q29 5 41 10Q52 -4 66 9Q85 1 86 18Q102 13 98 29Q106 38 94 50L80 65H32Z"/>
+    <path fill="url(#skin)" stroke="#481933" stroke-width="2.8"
+          d="M20 41Q21 34 29 29Q36 40 49 33Q58 47 72 32Q79 38 85 32L90 41C105 34 106 60 91 58C85 87 25 87 19 58C4 60 5 34 20 41Z"/>
+    <path d="M19 27Q21 20 29 22M34 17Q37 13 43 17M49 14Q55 8 62 14M69 20Q80 14 80 23"
+          stroke="#573348" stroke-width="3.3" fill="none"/>
+    <path d="M29 43Q35 38 43 41M67 41Q75 38 81 43" stroke="#361627" stroke-width="3" fill="none"/>
+    <g fill="#271129">
+      <ellipse cx="37" cy="52" rx="5.2" ry="6.7"/><ellipse cx="73" cy="52" rx="5.2" ry="6.7"/>
+    </g>
+    <g fill="#fff"><circle cx="38.5" cy="49" r="2"/><circle cx="74.5" cy="49" r="2"/></g>
+    <g fill="#e37051" opacity=".75">
+      <ellipse cx="29" cy="61" rx="5" ry="2.8"/><ellipse cx="81" cy="61" rx="5" ry="2.8"/>
+    </g>
+    <path d="M46 63Q55 66 64 63C62 74 48 74 46 63Z" fill="#b92d45" stroke="#41172f" stroke-width="2"/>
+    <path d="M49 64Q55 66 61 64L60 67H50Z" fill="#fff8e2"/>
+  </g>
+</svg>

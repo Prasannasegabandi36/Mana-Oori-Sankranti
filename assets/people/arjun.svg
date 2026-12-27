@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 160">
+<title>Arjun with a pink fighter kite</title>
+<defs>
+<radialGradient id="complexion" cx=".41" cy=".32" r=".76"><stop offset="0.00" stop-color="#ffc483"/><stop offset="0.50" stop-color="#dd8c53"/><stop offset="1.00" stop-color="#a44d32"/></radialGradient>
+<linearGradient id="silk" ><stop offset="0.00" stop-color="#f2821c"/><stop offset="0.50" stop-color="#ffcf25"/><stop offset="1.00" stop-color="#ff9623"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 134H48L49 153H26C22 152 25 146 34 144Z" fill="#582536" stroke="#481933" stroke-width="2.8"/><path d="M30 149L36 147" fill="none" stroke="#c05738" stroke-width="2"/><g transform="translate(110 0) scale(-1 1)">
+<path d="M35 134H48L49 153H26C22 152 25 146 34 144Z" fill="#582536" stroke="#481933" stroke-width="2.8"/><path d="M30 149L36 147" fill="none" stroke="#c05738" stroke-width="2"/>
+</g>
+<path d="M32 104L31 141Q41 145 47 142L55 115L55 105Z" fill="#068786" stroke="#481933" stroke-width="2.8"/><g transform="translate(110 0) scale(-1 1)">
+<path d="M32 104L31 141Q41 145 47 142L55 115L55 105Z" fill="#068786" stroke="#481933" stroke-width="2.8"/>
+</g>
+<path d="M36 70Q23 72 13 86L24 98L32 93L23 122Q56 128 85 122L78 89L84 97L97 87Q87 72 73 70Z" fill="url(#silk)" stroke="#481933" stroke-width="2.8"/>
+<path d="M55 76V106M27 117Q56 122 79 117M19 85L27 93" fill="none" stroke="#c33820" stroke-width="3"/>
+<ellipse cx="56" cy="84" rx="2" ry="2" fill="#fff2ad" stroke="#481933" stroke-width="0"/><ellipse cx="56" cy="92" rx="2" ry="2" fill="#fff2ad" stroke="#481933" stroke-width="0"/><ellipse cx="56" cy="100" rx="2" ry="2" fill="#fff2ad" stroke="#481933" stroke-width="0"/>
+<path d="M20 94Q14 114 6 95Q1 81 10 79Q15 78 16 84L25 91Z" fill="url(#complexion)" stroke="#481933" stroke-width="2.8"/>
+<path d="M12 42Q5 24 19 16L12 11Q26 6 33 10Q44 -1 65 8L79 4L78 12Q106 14 94 53L79 65L27 64Z" fill="#26132b" stroke="#481933" stroke-width="2.8"/>
+<path d="M20 41C6 34 5 58 20 57C26 89 84 89 90 57C105 58 104 34 90 41L84 28Q81 42 64 41L69 29Q52 45 28 37L34 30L20 41Z" fill="url(#complexion)" stroke="#481933" stroke-width="2.8"/>
+<path d="M24 20Q30 17 37 19M43 14Q58 8 67 15" fill="none" stroke="#663043" stroke-width="3"/>
+<path d="M30 42Q35 38 43 41" fill="none" stroke="#26132b" stroke-width="3"/><ellipse cx="37" cy="52" rx="5" ry="6.6" fill="#26132b" stroke="#481933" stroke-width="0"/><ellipse cx="38.5" cy="49" rx="1.9" ry="1.9" fill="#fff" stroke="#481933" stroke-width="0"/><ellipse cx="29" cy="61" rx="5.5" ry="2.8" fill="#ec795d" stroke="#481933" stroke-width="0"/><g transform="translate(110 0) scale(-1 1)">
+<path d="M30 42Q35 38 43 41" fill="none" stroke="#26132b" stroke-width="3"/><ellipse cx="37" cy="52" rx="5" ry="6.6" fill="#26132b" stroke="#481933" stroke-width="0"/><ellipse cx="38.5" cy="49" rx="1.9" ry="1.9" fill="#fff" stroke="#481933" stroke-width="0"/><ellipse cx="29" cy="61" rx="5.5" ry="2.8" fill="#ec795d" stroke="#481933" stroke-width="0"/>
+</g>
+<path d="M47 64Q55 66 63 64Q56 76 47 64Z" fill="#bc3138" stroke="#481933" stroke-width="2"/><path d="M52 67H58" fill="none" stroke="#fff4d3" stroke-width="1.5"/>
+<path d="M78 118Q105 125 90 138T103 155" fill="none" stroke="#662358" stroke-width="4"/>
+<path d="M78 118Q105 125 90 138T103 155" fill="none" stroke="#fdc947" stroke-width="2"/>
+<path d="M87 125L81 120L78 130L89 128L98 136L101 124Z" fill="#eb2878" stroke="#481933" stroke-width="1.8"/>
+<path d="M78 62L107 89L78 125L50 89Z" fill="#f32176" stroke="#481933" stroke-width="2.8"/>
+<path d="M78 65V121L105 89Z" fill="#fb518f" stroke="#481933" stroke-width="0"/>
+<path d="M59 80L68 89L78 80L87 89L97 80L78 63Z" fill="#21cccb" stroke="#ffe677" stroke-width="2"/>
+<path d="M78 64V120M53 89Q77 73 105 89" fill="none" stroke="#fff2ad" stroke-width="2"/>
+<ellipse cx="78" cy="95" rx="6" ry="6" fill="#ffce43" stroke="#bd5b1e" stroke-width="1.8"/>
+<path d="M90 99Q96 94 103 99Q110 104 102 111Q95 116 90 99Z" fill="url(#complexion)" stroke="#481933" stroke-width="2.4"/>
+</g>
+</svg>

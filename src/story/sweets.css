@@ -1,0 +1,119 @@
+/* The helpers gather at one edge of the work surface. Keep both the rolling
+   bowl and the serving leaf visible while changing between the two actions. */
+.sw-kitchen {
+  position:absolute; inset:0; overflow:hidden; background:#3f1235 url(../../assets/village.webp) center 57% / cover;
+  display:grid; grid-template-rows:40% 60%; isolation:isolate;
+}
+.sw-kitchen::before {
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(#21104180,transparent 32%,#cb5b1922 45%);
+}
+.sw-family {
+  position:relative; align-self:end; justify-self:center; width:min(98%,137cqh);
+  display:flex; align-items:flex-end; justify-content:center;
+}
+.sw-family img {
+  width:14%; display:block; margin-bottom:-5%; transform-origin:50% 65%;
+  filter:drop-shadow(0 4px 7px #38102366);
+  transition:filter .22s,transform .24s; pointer-events:none;
+}
+.sw-family img:nth-child(even) {width:12.5%;margin-bottom:-4%}
+.sw-family img.sw-active {
+  transform:translateY(-6%) scale(1.1); filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #ffdf48);
+}
+.sw-family .sw-cheer {animation:sw-joy .4s ease-out alternate 3}
+@keyframes sw-joy {to{transform:translateY(-9%) rotate(5deg)}}
+.sw-table {
+  display:grid; grid-template-rows:auto 1fr auto; grid-template-columns:100%;
+  position:relative; padding:clamp(13px,3cqh,32px) 10px max(clamp(10px,3cqh,28px),env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse at 50% 45%,#b65b2f88,transparent 72%),
+    repeating-linear-gradient(174deg,#7e301a10 0 6px,#ffc1740d 9px,#4112231c 10px 12px),
+    linear-gradient(#7a261e,#913c21 46%,#461431);
+  box-shadow:0 -4px 0 #873024,0 -9px 0 #ffc95c,0 -11px 0 #622822;
+}
+.sw-table::before {
+  content:''; position:absolute; inset:3px 0 auto; height:7px;
+  background:radial-gradient(circle at 50% 50%,#ffe8ae 1.5px,transparent 2px) center/13px 7px;
+}
+.sw-message {
+  color:#fff9ec; text-align:center; text-wrap:balance; position:relative;
+  font-size:clamp(.94rem,2.2cqh,1.25rem); line-height:1.3; text-shadow:0 1px 3px #350a2a;
+}
+.sw-message strong {display:block;color:#ffeb9d;font-size:clamp(1.1rem,2.8cqh,1.75rem)}
+.sw-counter {
+  display:flex; align-items:center; justify-content:center; gap:min(3vw,3cqh);
+  min-height:0; padding-block:8px; container-type:size;
+}
+.sw-bowl,.sw-leaf {
+  flex:none; position:relative; padding:0;
+  filter:drop-shadow(0 6px 3px #390c2270);
+}
+.sw-bowl {width:min(43cqw,90cqh); aspect-ratio:1; touch-action:none}
+.sw-leaf {width:min(52cqw,136cqh); aspect-ratio:360/160}
+.sw-counter svg {width:100%;height:100%;display:block}
+.sw-bowl:disabled {opacity:1;cursor:default}
+.sw-bowl:hover:enabled,.sw-bowl:active:enabled {transform:none;filter:drop-shadow(0 5px 8px #ffb61c88)}
+.sw-track {transition:stroke-dasharray .2s ease-out}
+.sw-dough {
+  position:absolute; width:50%; inset:25%; transition:transform .36s ease-out;
+  filter:drop-shadow(0 3px 3px #350d2899);
+}
+.sw-servings {
+  position:absolute; inset:0 13%; display:flex; justify-content:space-between; align-items:center;
+}
+.sw-servings span {width:31%;aspect-ratio:1}
+.sw-servings span:empty {border:2px dashed #f5ffc4cb; border-radius:50%; background:#134d2e69}
+.sw-servings svg {animation:sw-drop .45s ease-out;filter:drop-shadow(0 3px 2px #112b17a6)}
+@keyframes sw-drop {from{transform:translate(-150%,-48%) rotate(-90deg) scale(.8);opacity:.1}70%{transform:translateY(4%) scale(1.05)}}
+.sw-actions,.sw-pick {display:flex;justify-content:center;align-items:center;gap:clamp(6px,2vw,18px)}
+.sw-actions {min-height:clamp(50px,8cqh,76px)}
+.sw-actions button {
+  height:clamp(50px,8cqh,76px); border-radius:50px;
+  border:2px solid #fff1b8; background:linear-gradient(#ffde7b,#ffa634); color:#3f172a;
+  padding:0 clamp(15px,2.8vw,38px); box-shadow:inset 0 0 0 3px #b65215,0 4px 0 #5e1e2b;
+  font-weight:700; font-size:clamp(1rem,2.35cqh,1.45rem);
+}
+.sw-roll {min-width:min(72vw,280px)}
+.sw-pick button {background:linear-gradient(#fff5c8,#ffdba5); border-color:#ffd688; box-shadow:0 4px 0 #5e1e2b}
+.sw-pick svg {width:clamp(26px,5cqh,48px);height:auto}
+.sw-pick .sw-hint {box-shadow:0 0 14px #fef598; background:#dcffa2}
+@media(max-width:700px) {
+  .sw-kitchen {grid-template-rows:42% 58%}
+  .sw-family {width:min(100%,112cqh)}
+  .sw-pick {width:100%}
+  .sw-pick button {padding:4px;flex:1;max-width:160px;gap:4px;font-size:1rem}
+}
+@media(max-width:480px) {
+  .sw-pick button {flex-direction:column; height:68px; font-size:.94rem; border-radius:22px}
+  .sw-actions {min-height:68px}
+  .sw-pick svg {width:28px}
+  .sw-message strong {font-size:1.05rem}
+}
+@media(max-height:540px) {
+  .sw-family {width:min(96%,126cqh)}
+  .sw-table {padding:10px 8px 8px}
+  .sw-counter {padding-block:1px}
+  .sw-message {font-size:.9rem}
+  .sw-message strong {font-size:1rem}
+  .sw-actions {min-height:44px}
+  .sw-actions button {height:44px; padding:4px 10px; flex-direction:row; font-size:.91rem}
+  .sw-pick svg {width:22px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .sw-family .sw-cheer,.sw-servings svg {animation:none}
+}
+.sw-source,.sw-wish {
+  position:absolute; bottom:106%; transform:translateX(-50%); display:grid; place-items:center;
+  width:min(13vw,8cqh,70px); aspect-ratio:1; border-radius:50%;
+  border:2px solid #ffc965; background:#fff5d4; box-shadow:0 4px 9px #44102177;
+  pointer-events:none;
+}
+.sw-source::before,.sw-wish::before {
+  content:''; position:absolute; bottom:-6%; width:20%; aspect-ratio:1; transform:rotate(45deg);
+  background:inherit;
+}
+.sw-source svg,.sw-wish svg {width:78%;height:78%;position:relative}
+.sw-wish {background:#e6ffdf;border-color:#9dd951}
+@media(max-height:700px) {
+  .sw-source {display:none}
+}
